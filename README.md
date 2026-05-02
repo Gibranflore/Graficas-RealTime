@@ -7,3 +7,4 @@ bun install
 ```
 bun run dev
 ```
+Nota. Deberas de descargar el backend ya que es otro proyecto aparte este es el front end
